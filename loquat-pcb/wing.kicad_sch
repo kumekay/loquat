@@ -796,7 +796,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
+		(symbol "loquat:PG1316S"
 			(pin_numbers
 				(hide yes)
 			)
@@ -820,7 +820,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_Push"
+			(property "Value" "PG1316S"
 				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -830,7 +830,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "loquat:PG1316S"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -852,7 +852,7 @@
 					)
 				)
 			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" "Kailh PG1316S key switch. Pin 3 is the metal frame; it sits on pin 2, so wire pin 2 to GND."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -863,7 +863,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(property "ki_keywords" "switch key kailh pg1316s"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -874,7 +874,7 @@
 					)
 				)
 			)
-			(symbol "SW_Push_0_1"
+			(symbol "PG1316S_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -957,6 +957,24 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "FRAME"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -989,7 +1007,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1490,6 +1508,24 @@
 						)
 					)
 					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -30.48 0)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3962,7 +3998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 80.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +4180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
 			(at 90.17 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4204,6 +4240,9 @@
 		)
 		(pin "25"
 			(uuid "b780c511-caa1-413b-8d6e-f748b23d7b45")
+		)
+		(pin "33"
+			(uuid "188561e8-b88b-41fb-aef0-e5d7d56f9123")
 		)
 		(pin "16"
 			(uuid "002e4340-08b7-4970-9344-6c738e51e5e6")
@@ -4332,7 +4371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 20.32 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4981,7 +5020,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 39.37 0)
 		(unit 1)
 		(body_style 1)
@@ -5013,7 +5052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5052,6 +5091,9 @@
 		)
 		(pin "2"
 			(uuid "da7049f0-1831-46ee-a008-56453d9694e2")
+		)
+		(pin "3"
+			(uuid "7b4034c1-5b9f-45aa-8b68-dd4e791ab8c0")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -5407,7 +5449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -5439,7 +5481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5479,6 +5521,9 @@
 		(pin "2"
 			(uuid "0174b1c9-c445-445b-8036-62892cf8334f")
 		)
+		(pin "3"
+			(uuid "b41b1d61-94a7-4864-8632-b07587c811e4")
+		)
 		(instances
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
@@ -5493,7 +5538,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -5525,7 +5570,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5564,6 +5609,9 @@
 		)
 		(pin "2"
 			(uuid "34be0e75-dfe0-4af1-89a2-72349273e17b")
+		)
+		(pin "3"
+			(uuid "49e3241e-589f-4277-97cb-9bd580e259d3")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -5866,7 +5914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:hanxia-HX0.5-5P-CTXJ-H2.0-119"
 			(at 44.45 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6271,7 +6319,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -6303,7 +6351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6339,6 +6387,9 @@
 		)
 		(pin "2"
 			(uuid "29582f38-d2f3-4910-9cc1-8ff26373e6d3")
+		)
+		(pin "3"
+			(uuid "5c7f5163-2c0a-451a-83d1-258666e90822")
 		)
 		(pin "1"
 			(uuid "e132b342-3b55-4ed7-aa9e-7d18359658fc")
@@ -6442,7 +6493,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -6474,7 +6525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6510,6 +6561,9 @@
 		)
 		(pin "2"
 			(uuid "3310a8a6-d61f-4a99-909f-a59b14419042")
+		)
+		(pin "3"
+			(uuid "f24c6710-2a78-4595-b012-e2b9a357a58d")
 		)
 		(pin "1"
 			(uuid "76ec926f-1805-4a22-a22b-20f017eb532d")
@@ -6613,7 +6667,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -6645,7 +6699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6685,6 +6739,9 @@
 		(pin "2"
 			(uuid "15932218-ecb1-4903-804a-c969bc901794")
 		)
+		(pin "3"
+			(uuid "e7f37d02-32a0-4797-bc3b-6e6e7c4bf979")
+		)
 		(instances
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
@@ -6699,7 +6756,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -6731,7 +6788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6767,6 +6824,9 @@
 		)
 		(pin "2"
 			(uuid "10982a7d-c4c9-425c-bbbf-9dfb99d82aa1")
+		)
+		(pin "3"
+			(uuid "c12349a9-0a56-40e4-93b5-483c332fd68a")
 		)
 		(pin "1"
 			(uuid "31068a0d-6b80-46ed-b107-2111ac28106a")
@@ -6987,7 +7047,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 30.48 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7158,7 +7218,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 80.01 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7255,7 +7315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 54.61 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7394,7 +7454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -7426,7 +7486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7466,6 +7526,9 @@
 		(pin "2"
 			(uuid "00b7dc98-4ece-430a-901a-ae1401aa5d3f")
 		)
+		(pin "3"
+			(uuid "ba64cd74-18f5-4c71-9a9e-e17720b39e4d")
+		)
 		(instances
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
@@ -7480,7 +7543,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -7512,7 +7575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7551,6 +7614,9 @@
 		)
 		(pin "2"
 			(uuid "02c399fc-d120-4f28-a8b5-d01a787559a6")
+		)
+		(pin "3"
+			(uuid "af252567-a212-41ce-aca1-b2e0b93c05bf")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -7768,7 +7834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
 			(at 54.61 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7827,7 +7893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -7859,7 +7925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7895,6 +7961,9 @@
 		)
 		(pin "2"
 			(uuid "a1e6be78-0906-47ed-b7d9-d2d45cdc5fcf")
+		)
+		(pin "3"
+			(uuid "19e424f2-045a-4987-bca5-8f69abc22629")
 		)
 		(pin "1"
 			(uuid "b60e4682-5da5-4ed9-a435-de1830683221")
@@ -7945,7 +8014,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:hanxia-HX0.5-5P-CTXJ-H2.0-119"
 			(at 44.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8010,7 +8079,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -8042,7 +8111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8081,6 +8150,9 @@
 		)
 		(pin "2"
 			(uuid "d58d9247-74d6-403b-9503-2204a2621fd9")
+		)
+		(pin "3"
+			(uuid "671c6114-b388-4603-80cd-4a57cd5ceed3")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -8436,7 +8508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 39.37 0)
 		(unit 1)
 		(body_style 1)
@@ -8468,7 +8540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8505,6 +8577,9 @@
 		(pin "2"
 			(uuid "ab3e229d-3ea9-4bb9-b4c2-8cbaaa8b4b0d")
 		)
+		(pin "3"
+			(uuid "1f74b93d-4c30-4e89-bfa0-64d04459b3b6")
+		)
 		(pin "1"
 			(uuid "391dd5d2-40ac-47b7-8b62-f6abc189cf61")
 		)
@@ -8522,7 +8597,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -8554,7 +8629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -8591,6 +8666,9 @@
 		(pin "2"
 			(uuid "cf53e909-f994-43a9-bac3-195ea3b216d8")
 		)
+		(pin "3"
+			(uuid "1f60758a-d821-4ab0-a176-3482bbd2aa3e")
+		)
 		(pin "1"
 			(uuid "74d2d25c-5a37-48f4-83bc-f87ed03b5be3")
 		)
@@ -8608,7 +8686,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -8640,7 +8718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8680,6 +8758,9 @@
 		(pin "2"
 			(uuid "2eb7037f-9810-4a16-92a3-8bd19f322e51")
 		)
+		(pin "3"
+			(uuid "3be41908-dd2a-49ca-94e2-b05d9629bb42")
+		)
 		(instances
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
@@ -8694,7 +8775,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -8726,7 +8807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8765,6 +8846,9 @@
 		)
 		(pin "2"
 			(uuid "2748f537-ad99-4d0b-a751-f1892194c623")
+		)
+		(pin "3"
+			(uuid "df7fa5d4-1439-402c-9dbd-852b2de19aa2")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -8865,7 +8949,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 39.37 0)
 		(unit 1)
 		(body_style 1)
@@ -8897,7 +8981,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8936,6 +9020,9 @@
 		)
 		(pin "2"
 			(uuid "aa863454-2ebf-4599-8213-4bca23b0064f")
+		)
+		(pin "3"
+			(uuid "a6954a91-87a1-4217-b1a8-2d7bdb18c87e")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -9036,7 +9123,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 240.03 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -9068,7 +9155,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 240.03 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -9104,6 +9191,9 @@
 		)
 		(pin "2"
 			(uuid "c967a2a7-4faa-4e7b-a86b-8500a4428ad4")
+		)
+		(pin "3"
+			(uuid "41daab78-0e94-4e55-9103-f2d57d94d7ca")
 		)
 		(pin "1"
 			(uuid "bed203dd-d103-4b36-b883-f4c26d6471e9")
@@ -9409,7 +9499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 40.64 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9718,7 +9808,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -9750,7 +9840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9789,6 +9879,9 @@
 		)
 		(pin "2"
 			(uuid "93481636-3219-4e7b-a9b3-2020a0addd55")
+		)
+		(pin "3"
+			(uuid "1faa4e53-19a1-4183-8c40-671fd424a250")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -9889,7 +9982,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 139.7 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -9921,7 +10014,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 139.7 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9960,6 +10053,9 @@
 		)
 		(pin "2"
 			(uuid "a857058e-c041-470d-836c-55681f82fc35")
+		)
+		(pin "3"
+			(uuid "e57f24a5-4564-4f85-a516-b6bb40fd9760")
 		)
 		(instances
 			(project "loquat-pcb"
@@ -10060,7 +10156,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -10092,7 +10188,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10132,6 +10228,9 @@
 		(pin "2"
 			(uuid "4b54526e-bcf8-47b8-96c3-6cc6a0db8a3c")
 		)
+		(pin "3"
+			(uuid "1af7fd9c-1644-43c9-86aa-cb7e3a2aca11")
+		)
 		(instances
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
@@ -10146,7 +10245,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "loquat:PG1316S")
 		(at 190.5 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -10178,7 +10277,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "loquat:PG1316S"
 			(at 190.5 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10214,6 +10313,9 @@
 		)
 		(pin "2"
 			(uuid "5881a309-9ef9-4755-a3d3-e4c25e6940d3")
+		)
+		(pin "3"
+			(uuid "22fdfe26-db77-47b7-91f6-06ee0fa2157c")
 		)
 		(pin "1"
 			(uuid "f8795850-73aa-4d0f-a568-aff2d386e361")
