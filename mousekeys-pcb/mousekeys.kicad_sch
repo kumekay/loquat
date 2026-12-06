@@ -626,7 +626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "069ea6fd-63dd-463e-810c-5ead7c63d781")
-		(property "Reference" "SW45"
+		(property "Reference" "SW3"
 			(at 104.14 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -692,9 +692,9 @@
 			(uuid "069a3f93-5c73-43b7-90e2-d77b3c884f89")
 		)
 		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/eb071b3c-288d-482d-a4d7-230a9b000311"
-					(reference "SW45")
+			(project "mousekeys"
+				(path "/2da9c327-00dd-4247-b823-8d397bca384c"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -711,7 +711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e26c633-0d63-4738-ad37-b8b13251e729")
-		(property "Reference" "SW44"
+		(property "Reference" "SW2"
 			(at 104.14 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -777,9 +777,9 @@
 			(uuid "757606d4-d86c-4446-bb18-72bd704c5916")
 		)
 		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/eb071b3c-288d-482d-a4d7-230a9b000311"
-					(reference "SW44")
+			(project "mousekeys"
+				(path "/2da9c327-00dd-4247-b823-8d397bca384c"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -796,7 +796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4906bab6-05c6-4eef-a9f5-975bcf64783d")
-		(property "Reference" "J16"
+		(property "Reference" "J1"
 			(at 46.99 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -867,9 +867,9 @@
 			(uuid "9de9cfdb-5600-48e4-af3d-4705bc53b05a")
 		)
 		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/eb071b3c-288d-482d-a4d7-230a9b000311"
-					(reference "J16")
+			(project "mousekeys"
+				(path "/2da9c327-00dd-4247-b823-8d397bca384c"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -886,7 +886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b034c178-6fb8-4ed4-a0be-988ac580a985")
-		(property "Reference" "SW43"
+		(property "Reference" "SW1"
 			(at 104.14 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -952,9 +952,9 @@
 			(uuid "67f32496-7f04-4e7b-a28a-cfa33d04ee82")
 		)
 		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/eb071b3c-288d-482d-a4d7-230a9b000311"
-					(reference "SW43")
+			(project "mousekeys"
+				(path "/2da9c327-00dd-4247-b823-8d397bca384c"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
