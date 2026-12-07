@@ -7,3 +7,5 @@ loquat-pcb/.history/
 *.kicad_prl
 *.lck
 _notes/
+logo/scripts/build/
+__pycache__/
