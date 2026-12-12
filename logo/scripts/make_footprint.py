@@ -1,17 +1,23 @@
 #!/usr/bin/python3
 """Make the footprint of the pattern.
 
-Usage: /usr/bin/python3 make_footprint.py PATTERN.json LIBRARY.pretty
+Usage: /usr/bin/python3 make_footprint.py PATTERN.json LIBRARY.pretty [FRONT]
 
-This script needs the Python of KiCad.
+This script needs the Python of KiCad. Without FRONT, the footprint is the
+pattern for the back. With the word FRONT, it is the fruits for the front.
 """
 import json
 import sys
 
 import pcbnew
 
-NAME = "loquat-pattern-back"
 X, Y = 150.0, 100.0   # position of the footprint on the board, mm
+if sys.argv[3:] == ["FRONT"]:
+    NAME, REFERENCE, SILK, TEXT = ("loquat-fruits-front", "FRUITS", pcbnew.F_SilkS,
+                                   "Loquats for the front silkscreen")
+else:
+    NAME, REFERENCE, SILK, TEXT = ("loquat-pattern-back", "PATTERN", pcbnew.B_SilkS,
+                                   "Loquat pattern for the back silkscreen")
 
 
 def chain(points):
@@ -24,9 +30,9 @@ def chain(points):
 
 footprint = pcbnew.FOOTPRINT(None)
 footprint.SetFPID(pcbnew.LIB_ID("loquat", NAME))
-footprint.SetReference("PATTERN")
+footprint.SetReference(REFERENCE)
 footprint.SetValue(NAME)
-footprint.SetLibDescription("Loquat pattern for the back silkscreen. Place it "
+footprint.SetLibDescription(f"{TEXT}. Place it "
                             f"at X {X:g} mm, Y {Y:g} mm, angle 0.")
 footprint.SetBoardOnly(True)
 footprint.SetExcludedFromPosFiles(True)
@@ -49,7 +55,7 @@ for polygon in json.load(open(sys.argv[1])):
         outline.AddOutline(shape.Outline(i))
         item = pcbnew.PCB_SHAPE(footprint, pcbnew.SHAPE_T_POLY)
         item.SetPolyShape(outline)
-        item.SetLayer(pcbnew.B_SilkS)
+        item.SetLayer(SILK)
         item.SetFilled(True)
         item.SetWidth(0)
         footprint.Add(item)
