@@ -1018,7 +1018,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+			(property "Footprint" "loquat:HUQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1939,17 +1939,142 @@
 		)
 		(uuid "e6502d2c-37ab-4e02-bcef-048b3d562f22")
 	)
-	(no_connect
-		(at 102.87 130.81)
-		(uuid "2e48a725-5dd6-514e-8e14-9fc7e5d5264b")
+	(wire
+		(pts
+			(xy 102.87 130.81) (xy 107.95 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5776d2e6-0912-4b4a-bc6f-e80275c7d01a")
 	)
-	(no_connect
-		(at 102.87 135.89)
-		(uuid "3bcfde88-d148-58a9-bccf-ae7563f6508b")
+	(wire
+		(pts
+			(xy 102.87 133.35) (xy 107.95 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434822ce-82f5-4f49-86b7-273ab418359c")
 	)
-	(no_connect
-		(at 102.87 133.35)
-		(uuid "3ed5c51d-35c2-5683-b3f4-b515e1c7d62d")
+	(wire
+		(pts
+			(xy 102.87 135.89) (xy 107.95 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e73f95-fa3e-464f-b546-4787174d9871")
+	)
+	(wire
+		(pts
+			(xy 107.95 130.81) (xy 107.95 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c40bc1fd-f1c3-4443-ac61-f3d2e5a3558d")
+	)
+	(wire
+		(pts
+			(xy 107.95 133.35) (xy 110.49 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd9d10b-6d75-4497-b634-53c386cd82bb")
+	)
+	(junction
+		(at 107.95 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54368173-9ffb-49ee-8928-75cee215bfbc")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 110.49 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29501c11-7aea-4c6b-b027-c7c2bf32e7eb")
+		(property "Reference" "#PWR1040"
+			(at 110.49 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 110.49 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcc53f5e-17e9-407b-975f-fe4ca0fa375d")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/4b72715c-aa5e-5003-b4f2-56beb89e7eb0"
+					(reference "#PWR1040")
+					(unit 1)
+				)
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e/a858878f-750f-59ab-a790-ce4f06296ca2"
+					(reference "#PWR2040")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -3971,7 +4096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+		(property "Footprint" "loquat:HUQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
 			(at 90.17 105.41 0)
 			(hide yes)
 			(show_name no)

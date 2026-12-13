@@ -25,7 +25,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+		(property "Footprint" "loquat:HUQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
 			(at 0 0 0)
 			(effects
 				(font
