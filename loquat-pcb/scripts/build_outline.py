@@ -230,7 +230,7 @@ tp_keep = inflate(rect(TP[0] - TP_W / 2 + TPR - TP_GAP, TP[0] + TP_W / 2 - TPR +
                        TP[1] - TP_H / 2 + TPR - TP_GAP, TP[1] + TP_H / 2 - TPR + TP_GAP), TPR)
 tp_keep = union(tp_keep, inflate(tp_rect, 0.3))             # the exact touchpad corners too
 tp_zone = rect(TP[0] - TP_W / 2 - TP_ZONE, TP[0] + TP_W / 2 + TP_ZONE, TP[1] - TP_H / 2 - TP_ZONE, APEX[1] + 2)
-cut_key = [(-30, -30), (8.4, -30), (8.4, 8.4), (-30, 8.4)]  # the removable outer pinky key (SW1, SW22)
+cut_key = [(-30, -30), (8.4, -30), (8.4, 8.4), (-30, 8.4)]  # the removable outer pinky key (SW1, SW42)
 limit = rect(CX - LIMIT_W / 2, CX + LIMIT_W / 2, TOP_Y - 130.0, TOP_Y)
 for m in (lambda p: p, mir):
     limit = union(limit, chain([m(w(*p)) for p in cut_key]))   # the removable keys may go past the limit
@@ -259,7 +259,7 @@ def keycap_areas():
         m = KEY_MARGIN
         while True:
             k = keycap_area(i, m)
-            if i in (1, 22) or m <= 0 or minus(k, limit).Area() < 1e6 * 1e-3:
+            if i in (1, 42) or m <= 0 or minus(k, limit).Area() < 1e6 * 1e-3:
                 break
             m = round(m - 0.05, 3)
         if m < KEY_MARGIN:
