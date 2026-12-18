@@ -1843,6 +1843,26 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 149.86) (xy 160.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19475486-333c-402d-a264-22da2cba595e")
+	)
+	(wire
+		(pts
+			(xy 72.39 69.85) (xy 72.39 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bac0860-daca-42b4-8dbc-63a001719b3a")
+	)
+	(wire
+		(pts
 			(xy 165.1 121.92) (xy 160.02 121.92)
 		)
 		(stroke
@@ -1983,6 +2003,56 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 152.4) (xy 160.02 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "458e946f-2aa5-41c5-a6b2-1976a9284184")
+	)
+	(wire
+		(pts
+			(xy 127 154.94) (xy 123.19 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472cee20-9dd9-4be7-b5a8-63f421b0e7cc")
+	)
+	(wire
+		(pts
+			(xy 127 149.86) (xy 121.92 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4af4fc6e-07fb-461e-a4ec-4719e0c30276")
+	)
+	(wire
+		(pts
+			(xy 165.1 154.94) (xy 161.29 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bfb12f6-0e19-49c2-b1fa-a88873955bb2")
+	)
+	(wire
+		(pts
+			(xy 97.79 139.7) (xy 101.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e044d84-9f16-4690-b583-9c1a3fccf013")
+	)
+	(wire
+		(pts
 			(xy 125.73 50.8) (xy 125.73 49.53)
 		)
 		(stroke
@@ -2003,6 +2073,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 160.02) (xy 121.92 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57daafd6-4376-4a90-a754-842ba9817c9b")
+	)
+	(wire
+		(pts
 			(xy 165.1 119.38) (xy 160.02 119.38)
 		)
 		(stroke
@@ -2013,6 +2093,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 95.25) (xy 34.29 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6208d787-ba4b-4f3f-833d-acf3223cdcb7")
+	)
+	(wire
+		(pts
 			(xy 72.39 92.71) (xy 76.2 92.71)
 		)
 		(stroke
@@ -2020,6 +2110,16 @@
 			(type default)
 		)
 		(uuid "6285b652-9034-5f82-bdcb-478a4dc503d4")
+	)
+	(wire
+		(pts
+			(xy 90.17 139.7) (xy 87.63 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6401a34e-7991-4ecc-9653-74943b362176")
 	)
 	(wire
 		(pts
@@ -2183,6 +2283,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 142.24) (xy 99.06 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90cdc29e-4f36-4a39-8439-131560ddc97e")
+	)
+	(wire
+		(pts
 			(xy 76.2 92.71) (xy 76.2 95.25)
 		)
 		(stroke
@@ -2210,6 +2320,16 @@
 			(type default)
 		)
 		(uuid "9b5e1b4a-e8c2-599b-94de-cf60523dfbe6")
+	)
+	(wire
+		(pts
+			(xy 127 162.56) (xy 121.92 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ed5cd6c-09cb-4c0b-998f-64b9b3425691")
 	)
 	(wire
 		(pts
@@ -2293,6 +2413,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 162.56) (xy 160.02 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8765217-d787-4a1c-8b87-41c0528c2834")
+	)
+	(wire
+		(pts
 			(xy 50.8 142.24) (xy 50.8 144.78)
 		)
 		(stroke
@@ -2343,6 +2473,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 142.24) (xy 99.06 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d40c53f4-e270-46dd-aa21-bbb7041e537c")
+	)
+	(wire
+		(pts
 			(xy 72.39 82.55) (xy 80.01 82.55)
 		)
 		(stroke
@@ -2360,6 +2500,16 @@
 			(type default)
 		)
 		(uuid "ea8bab15-c29f-5cbd-943d-a7da36c2f12d")
+	)
+	(wire
+		(pts
+			(xy 127 152.4) (xy 121.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb089907-b190-41d5-b9da-dcf18f3b2dd2")
 	)
 	(wire
 		(pts
@@ -2391,6 +2541,36 @@
 		)
 		(uuid "fada5853-b424-4580-804f-5eab40b38e18")
 	)
+	(wire
+		(pts
+			(xy 127 157.48) (xy 123.19 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcb5a02d-4aa9-4859-88d3-06a4f45fffbc")
+	)
+	(wire
+		(pts
+			(xy 165.1 157.48) (xy 161.29 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf244bb-fa68-47ad-8fcc-ea95b5ad29ad")
+	)
+	(wire
+		(pts
+			(xy 165.1 160.02) (xy 160.02 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe8b0b9a-2bde-48df-aebd-1472de92a300")
+	)
 	(label "AUX2"
 		(at 49.53 111.76 180)
 		(effects
@@ -2421,6 +2601,16 @@
 		)
 		(uuid "0be67160-85b9-5a82-9f41-ab0f152946c6")
 	)
+	(label "PWR_BTN"
+		(at 34.29 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c051e9c-83bf-4c37-8625-c890bb1a4f8c")
+	)
 	(label "INT_R"
 		(at 41.91 72.39 180)
 		(effects
@@ -2441,6 +2631,26 @@
 		)
 		(uuid "1cd58a8e-13d4-55dd-8008-dd943167fbf0")
 	)
+	(label "VBUS"
+		(at 72.39 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21540af8-7dad-47ab-9503-72c0e45c6d0f")
+	)
+	(label "TP_NRST"
+		(at 160.02 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22642537-7ec3-4a5d-9e67-9386932c575d")
+	)
 	(label "INT_L"
 		(at 115.57 60.96 0)
 		(effects
@@ -2450,6 +2660,16 @@
 			(justify left)
 		)
 		(uuid "244b2a1b-16ff-5f74-bf70-19ca72dbc8fc")
+	)
+	(label "TP_RDY"
+		(at 160.02 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2612935b-2504-444d-9033-48bd56099748")
 	)
 	(label "VBAT"
 		(at 49.53 139.7 180)
@@ -2541,6 +2761,26 @@
 		)
 		(uuid "9810c74a-8857-5b2b-aad5-b27961fb3dc8")
 	)
+	(label "VBUS"
+		(at 87.63 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "987a851d-9941-464b-928b-4e3433fe14d3")
+	)
+	(label "TP_NRST"
+		(at 121.92 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a6aba363-99e2-4729-b154-8a8768eeafff")
+	)
 	(label "INT_L"
 		(at 212.09 64.77 180)
 		(effects
@@ -2580,6 +2820,16 @@
 			(justify right)
 		)
 		(uuid "cec9eb43-51bd-44c2-9005-746027cd9ece")
+	)
+	(label "TP_RDY"
+		(at 121.92 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d967b927-ec3f-4477-8837-1d8c54a0a606")
 	)
 	(label "AUX1"
 		(at 49.53 109.22 180)
@@ -2621,7 +2871,7 @@
 		)
 		(uuid "f6eaef14-a9b5-4124-ab07-9dc5da6d879e")
 	)
-	(global_label "SDA"
+	(global_label "SCL"
 		(shape bidirectional)
 		(at 160.02 119.38 180)
 		(effects
@@ -2665,7 +2915,29 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SDA"
+		(shape bidirectional)
+		(at 121.92 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "349bde97-5a48-4019-9e9a-7b0dd0fba8a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDA"
 		(shape bidirectional)
 		(at 160.02 121.92 180)
 		(effects
@@ -2711,6 +2983,28 @@
 	)
 	(global_label "SCL"
 		(shape bidirectional)
+		(at 121.92 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "449f9660-4953-4d28-af3b-e6b4915cf9f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape bidirectional)
 		(at 121.92 121.92 180)
 		(effects
 			(font
@@ -2731,7 +3025,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SCL"
 		(shape bidirectional)
 		(at 121.92 119.38 180)
 		(effects
@@ -2775,7 +3069,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SCL"
 		(shape bidirectional)
 		(at 160.02 90.17 180)
 		(effects
@@ -2819,7 +3113,7 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SDA"
 		(shape bidirectional)
 		(at 121.92 92.71 180)
 		(effects
@@ -2841,7 +3135,29 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SDA"
+		(shape bidirectional)
+		(at 160.02 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab4273f3-73c9-4fa9-88c2-4ba007db235e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.02 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDA"
 		(shape bidirectional)
 		(at 160.02 92.71 180)
 		(effects
@@ -2863,7 +3179,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SCL"
 		(shape bidirectional)
 		(at 121.92 90.17 180)
 		(effects
@@ -2885,179 +3201,24 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 31.75 95.25) (xy 34.29 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6208d787-ba4b-4f3f-833d-acf3223cdcb7")
-	)
-	(label "PWR_BTN"
-		(at 34.29 95.25 0)
+	(global_label "SCL"
+		(shape bidirectional)
+		(at 160.02 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "0c051e9c-83bf-4c37-8625-c890bb1a4f8c")
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 26.67 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26d00e42-9f92-47e4-8fe6-a5214c360f1e")
-		(property "Reference" "SW46"
-			(at 26.67 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_BTN"
-			(at 26.67 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
-			(at 26.67 95.25 0)
+		(uuid "f15d6c12-e473-4c5b-85a5-7443ba754b98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.02 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Soft off button. Wakes the nRF52840 from ZMK soft off."
-			(at 26.67 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fffa718d-a0a0-4633-b6d5-bb01be3e3d50")
-		)
-		(pin "2"
-			(uuid "09c2cb52-331f-4e77-a683-ae4076786d00")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "SW46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 21.59 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8faddef-bce1-432f-9564-f9ff5657d879")
-		(property "Reference" "#PWR0021"
-			(at 21.59 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 21.59 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 21.59 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 21.59 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b394ca6-469e-4b59-8370-202a4dc20077")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0021")
-					(unit 1)
 				)
 			)
 		)
@@ -3646,6 +3807,247 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 26.67 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26d00e42-9f92-47e4-8fe6-a5214c360f1e")
+		(property "Reference" "SW46"
+			(at 26.67 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_BTN"
+			(at 26.67 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
+			(at 26.67 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Soft off button. Wakes the nRF52840 from ZMK soft off."
+			(at 26.67 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fffa718d-a0a0-4633-b6d5-bb01be3e3d50")
+		)
+		(pin "2"
+			(uuid "09c2cb52-331f-4e77-a683-ae4076786d00")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "SW46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28780aff-def4-4138-808f-e144f81ad591")
+		(property "Reference" "#PWR0022"
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "362f524f-5765-4581-a5bf-bc7024d701c3")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 123.19 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fa067d0-a7eb-4fd7-b899-eed9750ae13f")
+		(property "Reference" "#PWR0023"
+			(at 125.73 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 125.73 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d5e9cb3-bbf4-4948-9e3e-7ddb05bb9628")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
 		(at 132.08 119.38 0)
 		(unit 1)
@@ -3733,6 +4135,87 @@
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 161.29 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b87933f-ac72-4a38-a1e4-24f2bcbd777f")
+		(property "Reference" "#PWR0012"
+			(at 163.83 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 163.83 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdefd101-e1fc-4f8a-9f01-601ec2f80b9d")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0012")
 					(unit 1)
 				)
 			)
@@ -4240,6 +4723,87 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 99.06 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ed3cb58-4a50-4647-bca1-22576c762126")
+		(property "Reference" "#PWR0024"
+			(at 99.06 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "ca09b50b-bd2a-48a1-ae8a-860330ac6888")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 52.07 121.92 90)
 		(unit 1)
@@ -4701,6 +5265,87 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 161.29 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ff3d4d1-4651-48ed-9425-9c354ba7f9eb")
+		(property "Reference" "#PWR0013"
+			(at 163.83 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.29 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edc1009c-7aef-4be7-bb63-b151008de8c1")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 50.8 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -5119,6 +5764,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 93.98 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5aaf08f-892b-4d1c-9951-243fc437f156")
+		(property "Reference" "D1"
+			(at 93.98 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B5819W"
+			(at 93.98 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Schottky diode, 40 V 1 A. Blocks reverse polarity and keeps the charge holes without voltage when USB gives the power."
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "39c8ab86-b975-4452-a669-ef01c45c57d5")
+		)
+		(pin "2"
+			(uuid "59ffc174-faaf-4b47-821f-8897996e195c")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 125.73 54.61 0)
 		(unit 1)
@@ -5363,6 +6090,102 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 132.08 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec180e4c-1746-41df-9773-8c7c7daffbea")
+		(property "Reference" "J17"
+			(at 134.62 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HOLES_TPS43_6p"
+			(at 134.62 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 132.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Azoteq TPS43 touchpad FFC: verify pin order vs module drawing"
+			(at 132.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2ddea7b5-fec5-4d92-b384-b0ee8235c058")
+		)
+		(pin "2"
+			(uuid "ce746cca-b5b8-48db-a0ed-c2d599e15e2a")
+		)
+		(pin "3"
+			(uuid "936000e1-81c3-447b-bddd-b4e07d349545")
+		)
+		(pin "4"
+			(uuid "aceba743-d8e0-4d19-94f2-1d935c10e980")
+		)
+		(pin "5"
+			(uuid "abdb34cc-71fb-4b47-a018-ebe0bf58aee5")
+		)
+		(pin "6"
+			(uuid "c60d7236-52e8-4c65-b20e-0fa0052e0234")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
 		(at 132.08 90.17 0)
 		(unit 1)
@@ -5450,6 +6273,168 @@
 			(project "loquat-pcb"
 				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
 					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 106.68 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f78cb571-e2f0-45ac-b61b-a00d9c553971")
+		(property "Reference" "J18"
+			(at 109.22 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HOLES_CHG_2p"
+			(at 109.22 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 106.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Holes for an external 5 V charge input, for example magnetic pogo pins. Pin 1 is 5 V, pin 2 is GND."
+			(at 106.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "8d2336fe-2214-45fc-b5e3-359077a91add")
+		)
+		(pin "2"
+			(uuid "daa00aa1-99a9-4c91-bef7-f5ca2c0cf5c2")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8faddef-bce1-432f-9564-f9ff5657d879")
+		(property "Reference" "#PWR0021"
+			(at 21.59 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 21.59 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b394ca6-469e-4b59-8370-202a4dc20077")
+		)
+		(instances
+			(project "loquat-pcb"
+				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
+					(reference "#PWR0021")
 					(unit 1)
 				)
 			)
@@ -5620,991 +6605,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 165.1 149.86) (xy 160.02 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19475486-333c-402d-a264-22da2cba595e")
-	)
-	(wire
-		(pts
-			(xy 165.1 152.4) (xy 160.02 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "458e946f-2aa5-41c5-a6b2-1976a9284184")
-	)
-	(wire
-		(pts
-			(xy 165.1 154.94) (xy 161.29 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bfb12f6-0e19-49c2-b1fa-a88873955bb2")
-	)
-	(wire
-		(pts
-			(xy 165.1 157.48) (xy 161.29 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcf244bb-fa68-47ad-8fcc-ea95b5ad29ad")
-	)
-	(wire
-		(pts
-			(xy 165.1 160.02) (xy 160.02 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe8b0b9a-2bde-48df-aebd-1472de92a300")
-	)
-	(wire
-		(pts
-			(xy 165.1 162.56) (xy 160.02 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8765217-d787-4a1c-8b87-41c0528c2834")
-	)
-	(label "TP_RDY"
-		(at 160.02 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2612935b-2504-444d-9033-48bd56099748")
-	)
-	(label "TP_NRST"
-		(at 160.02 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22642537-7ec3-4a5d-9e67-9386932c575d")
-	)
-	(global_label "SCL"
-		(shape bidirectional)
-		(at 160.02 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f15d6c12-e473-4c5b-85a5-7443ba754b98")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SDA"
-		(shape bidirectional)
-		(at 160.02 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ab4273f3-73c9-4fa9-88c2-4ba007db235e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 161.29 154.94 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ff3d4d1-4651-48ed-9425-9c354ba7f9eb")
-		(property "Reference" "#PWR0013"
-			(at 163.83 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 161.29 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "edc1009c-7aef-4be7-bb63-b151008de8c1")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 161.29 157.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b87933f-ac72-4a38-a1e4-24f2bcbd777f")
-		(property "Reference" "#PWR0012"
-			(at 163.83 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 163.83 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bdefd101-e1fc-4f8a-9f01-601ec2f80b9d")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 127 149.86) (xy 121.92 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4af4fc6e-07fb-461e-a4ec-4719e0c30276")
-	)
-	(wire
-		(pts
-			(xy 127 152.4) (xy 121.92 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb089907-b190-41d5-b9da-dcf18f3b2dd2")
-	)
-	(wire
-		(pts
-			(xy 127 154.94) (xy 123.19 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "472cee20-9dd9-4be7-b5a8-63f421b0e7cc")
-	)
-	(wire
-		(pts
-			(xy 127 157.48) (xy 123.19 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcb5a02d-4aa9-4859-88d3-06a4f45fffbc")
-	)
-	(wire
-		(pts
-			(xy 127 160.02) (xy 121.92 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57daafd6-4376-4a90-a754-842ba9817c9b")
-	)
-	(wire
-		(pts
-			(xy 127 162.56) (xy 121.92 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ed5cd6c-09cb-4c0b-998f-64b9b3425691")
-	)
-	(label "TP_RDY"
-		(at 121.92 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d967b927-ec3f-4477-8837-1d8c54a0a606")
-	)
-	(label "TP_NRST"
-		(at 121.92 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a6aba363-99e2-4729-b154-8a8768eeafff")
-	)
-	(global_label "SCL"
-		(shape bidirectional)
-		(at 121.92 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "449f9660-4953-4d28-af3b-e6b4915cf9f8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SDA"
-		(shape bidirectional)
-		(at 121.92 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "349bde97-5a48-4019-9e9a-7b0dd0fba8a5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 123.19 154.94 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28780aff-def4-4138-808f-e144f81ad591")
-		(property "Reference" "#PWR0022"
-			(at 125.73 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 123.19 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "362f524f-5765-4581-a5bf-bc7024d701c3")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 123.19 157.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fa067d0-a7eb-4fd7-b899-eed9750ae13f")
-		(property "Reference" "#PWR0023"
-			(at 125.73 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 125.73 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d5e9cb3-bbf4-4948-9e3e-7ddb05bb9628")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 132.08 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec180e4c-1746-41df-9773-8c7c7daffbea")
-		(property "Reference" "J17"
-			(at 134.62 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HOLES_TPS43_6p"
-			(at 134.62 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
-			(at 132.08 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Azoteq TPS43 touchpad FFC: verify pin order vs module drawing"
-			(at 132.08 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "2ddea7b5-fec5-4d92-b384-b0ee8235c058")
-		)
-		(pin "2"
-			(uuid "ce746cca-b5b8-48db-a0ed-c2d599e15e2a")
-		)
-		(pin "3"
-			(uuid "936000e1-81c3-447b-bddd-b4e07d349545")
-		)
-		(pin "4"
-			(uuid "aceba743-d8e0-4d19-94f2-1d935c10e980")
-		)
-		(pin "5"
-			(uuid "abdb34cc-71fb-4b47-a018-ebe0bf58aee5")
-		)
-		(pin "6"
-			(uuid "c60d7236-52e8-4c65-b20e-0fa0052e0234")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "J17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 106.68 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f78cb571-e2f0-45ac-b61b-a00d9c553971")
-		(property "Reference" "J18"
-			(at 109.22 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HOLES_CHG_2p"
-			(at 109.22 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 106.68 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Holes for an external 5 V charge input, for example magnetic pogo pins. Pin 1 is 5 V, pin 2 is GND."
-			(at 106.68 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "8d2336fe-2214-45fc-b5e3-359077a91add")
-		)
-		(pin "2"
-			(uuid "daa00aa1-99a9-4c91-bef7-f5ca2c0cf5c2")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "J18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 93.98 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d5aaf08f-892b-4d1c-9951-243fc437f156")
-		(property "Reference" "D1"
-			(at 93.98 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "B5819W"
-			(at 93.98 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 93.98 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Schottky diode, 40 V 1 A. Blocks reverse polarity and keeps the charge holes without voltage when USB gives the power."
-			(at 93.98 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "39c8ab86-b975-4452-a669-ef01c45c57d5")
-		)
-		(pin "2"
-			(uuid "59ffc174-faaf-4b47-821f-8897996e195c")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 99.06 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ed3cb58-4a50-4647-bca1-22576c762126")
-		(property "Reference" "#PWR0024"
-			(at 99.06 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 99.06 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "ca09b50b-bd2a-48a1-ae8a-860330ac6888")
-		)
-		(instances
-			(project "loquat-pcb"
-				(path "/d3adab89-eee8-4ded-bab7-48f0ca8b443e"
-					(reference "#PWR0024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 97.79 139.7) (xy 101.6 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e044d84-9f16-4690-b583-9c1a3fccf013")
-	)
-	(wire
-		(pts
-			(xy 90.17 139.7) (xy 87.63 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6401a34e-7991-4ecc-9653-74943b362176")
-	)
-	(wire
-		(pts
-			(xy 101.6 142.24) (xy 99.06 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d40c53f4-e270-46dd-aa21-bbb7041e537c")
-	)
-	(wire
-		(pts
-			(xy 99.06 142.24) (xy 99.06 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90cdc29e-4f36-4a39-8439-131560ddc97e")
-	)
-	(wire
-		(pts
-			(xy 72.39 69.85) (xy 72.39 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bac0860-daca-42b4-8dbc-63a001719b3a")
-	)
-	(label "VBUS"
-		(at 87.63 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "987a851d-9941-464b-928b-4e3433fe14d3")
-	)
-	(label "VBUS"
-		(at 72.39 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "21540af8-7dad-47ab-9503-72c0e45c6d0f")
 	)
 	(sheet
 		(at 219.71 54.61)
