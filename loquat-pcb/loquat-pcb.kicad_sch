@@ -6544,7 +6544,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT_JST-SH"
+		(property "Value" "BAT_PicoBlade-1.25"
 			(at 62.23 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6555,7 +6555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "loquat:Molex_PicoBlade_53048-0210_1x02_P1.25mm_Horizontal"
 			(at 59.69 139.7 0)
 			(hide yes)
 			(show_name no)
