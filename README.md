@@ -1,6 +1,14 @@
 # Loquat
 
-Keyboard for the Lenovo Legion Go (`loquat-legiongo`): a 207×130 mm board with tight-pitch PG1316S-style keys and an Azoteq TPS43 touchpad, designed with [Ergogen](https://ergogen.xyz).
+Loquat is a keyboard with Kailh PG1316S switches and an Azoteq TPS43 touchpad. One PCB serves two builds: a keyboard with 40 keys for the Lenovo Legion Go, and a keyboard with 42 keys for the ThinkPad T14 Gen 1. The Legion Go build fits in 207 × 130 mm.
+
+The key layout comes from [Ergogen](https://ergogen.xyz). The board is a KiCad project in [`loquat-pcb/`](loquat-pcb/).
+
+## Documentation
+
+- [Hardware](docs/hardware.md): the builds, the parts, the pins, the connectors and the power.
+- [Key map](docs/key-map.md): the switch and the expander pin of each key.
+- [Firmware](docs/firmware.md): what the board needs from the firmware.
 
 ## Layout / outlines
 
