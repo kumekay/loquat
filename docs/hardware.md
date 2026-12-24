@@ -92,7 +92,8 @@ The FFC connectors are Hanxia HX0.5 parts: LCSC C5691130 with 5 pins and LCSC C5
 
 | Connector | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 | Pin 6 |
 |---|---|---|---|---|---|---|
-| Link (J1, J2, J7, J8, J10 to J13) | 3V3 | GND | SCL | SDA | INT | |
+| Link, FFC (J1, J2, J12, J13) | 3V3 | GND | SCL | SDA | INT | |
+| Link, hole rows (J7, J8, J10, J11) | INT | 3V3 | GND | SDA | SCL | |
 | Touchpad (J3, J17) | RDY | NRST | GND | 3V3 | SCL | SDA |
 | AUX (J9) | AUX1 | AUX2 | AUX3 | AUX4 | GND | 3V3 |
 | Battery (J4) | GND | VBAT | | | | |
@@ -100,7 +101,7 @@ The FFC connectors are Hanxia HX0.5 parts: LCSC C5691130 with 5 pins and LCSC C5
 
 The INT pin is INT_L on the connectors of the left side and INT_R on the connectors of the right side.
 
-On the uncut board, tracks on the bridges connect the hub to the wings. No cable is necessary. On the cut board, connect each wing to the hub with 5 wires or with an FFC. Connect pin 1 to pin 1. The connectors J12 and J13 at the outer edges also serve a later split variant that can tent.
+On the uncut board, tracks on the bridges connect the hub to the wings. No cable is necessary. On the cut board, connect each wing to the hub with 5 wires between the hole rows or with an FFC. Connect pin 1 to pin 1. The pin order of the hole rows is not the pin order of the FFC connectors. The connectors J12 and J13 at the outer edges also serve a later split variant that can tent.
 
 ## AUX header
 
@@ -115,17 +116,19 @@ The AUX header J9 serves the fingerprint sensor on the Legion Go and the mouse k
 | 5 | GND | GND | GND | GND |
 | 6 | 3V3 | 3V3 | Not used | VIN |
 
-The holes have the same order as the connector of the sensor.
+The holes have the same order as the connector of the sensor. The labels on the back of the board show the XIAO pins: D6, D5, D4, D1, GND, 3V3.
 
 ## Mouse key board
 
 The mouse key board is a separate KiCad project in `mousekeys-pcb/`. It uses the libraries of `loquat-pcb/`. On the T14 Gen 1, the TrackPoint button strip is part of the keyboard. The mouse key board takes its place.
 
-- The board is 54.5 × 23.3 mm and has two holes for M2 screws.
-- It has 3 PG1316S switches and one row of 4 holes: key 1, key 2, key 3, GND.
+- The board is 63 × 11 mm. The space for it in the T14 is at most 99.7 × 17 mm.
+- It has two holes for M2 screws at each end, 6 mm apart.
+- It has 3 Alps SKQG buttons with stem, the same part as the soft off button SW46. The keys are 21 mm apart. From left to right they are key 1 (SW1), key 3 (SW3) and key 2 (SW2).
+- It has one row of 4 holes between SW1 and SW3: key 1, key 2, key 3, GND.
 - It has no chip. Each key connects one XIAO pin to GND through the AUX header.
 
-The mouse key board is not routed. Its switch footprints are an older copy with milled locating holes. Update them from the library before you route the board.
+The script `mousekeys-pcb/scripts/build_board.py` made the first version of the board. The board now has changes that the script does not have: the positions of SW2 and SW3 are exchanged, and all tracks are on the front. Do not run the script on the current board. It removes these changes.
 
 ## Fingerprint sensor
 
@@ -172,9 +175,10 @@ The key positions come from `ergogen/config.yaml`.
 - Size of the uncut board: 231.8 × 129.1 mm.
 - Tracks: 0.2 mm minimum width and 0.16 mm clearance.
 - Vias: 0.6 mm pad and 0.3 mm hole.
-- Ground: one GND zone on the back.
+- Ground: one GND zone on the back and five GND zones on the front (hub, two wings, two removable keys). Vias and the plated GND holes of the switches connect the front zones to the back zone. The front zones do not cross the break lines, so there is no front GND copper at a cut edge.
 - Switch holes: each PG1316S has two drilled locating holes without plating, 1.05 mm and 1.25 mm.
 - Antenna: the rule area `XIAO antenna` keeps both layers free of copper below the antenna of the XIAO.
+- Solder paste: only on the front. The openings for the 0.5 mm pitch pads of the FFC connectors are 0.25 mm wide, and the pads are 0.35 mm wide.
 - Colors: yellow solder mask and white silkscreen.
 
 The script `loquat-pcb/scripts/build_outline.py` makes the board outline. The scripts in `logo/scripts/` make the pattern on the back and the label and the fruits on the front. Each folder has a README.
