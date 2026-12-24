@@ -18,7 +18,7 @@ The front has two footprints:
 - `loquat-label-front` contains the name LOQUAT and the link `kumekay.com/loquat`. The text is in the center of the free area of the left wing, between the holes H2 and H3. It is parallel to the keys of the wing.
 - `loquat-fruits-front` contains small loquats in outline. They are only where the keycaps do not cover the board. They keep a clear distance to the edges, the parts and the labels.
 
-Both footprints are on the board and locked. The label is at X 77.11 mm, Y 112.08 mm, angle -42. The fruits are at X 150 mm, Y 100 mm, angle 0. The constants at the top of `scripts/make_label.py` and `scripts/fit_fruits.py` set the size and the position of the text and the fruits.
+Both footprints are on the board and locked. The label is at X 77.41 mm, Y 111.50 mm, angle -42. The fruits are at X 150.30 mm, Y 99.42 mm, angle 0. If you fit the fruits again, set them to X 150 mm, Y 100 mm. The constants at the top of `scripts/make_label.py` and `scripts/fit_fruits.py` set the size and the position of the text and the fruits.
 
 ## Add the pattern to the board
 
