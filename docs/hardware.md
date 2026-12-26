@@ -32,6 +32,7 @@ All parts are on the front of the board.
 | R1, R2 | 4.7 kΩ | Pull-up resistors of SDA and SCL, on the hub |
 | R3, R4 | 100 kΩ | Pull-up resistors of INT_L and INT_R, on the hub |
 | R5, R6 | 100 kΩ | Pull-up resistor of the RESET pin of each expander |
+| R7 | 5.1 kΩ | Connects the detect hole of J18 to GND, on the hub |
 | C1 to C6 | 2 × 100 nF and 1 × 1 µF for each expander | Supply capacitors |
 | JP1, JP2 | Solder jumper with 3 pads | I2C address of each expander |
 | H1 to H14 | 2.2 mm hole | Mounting holes for M2 screws |
@@ -86,7 +87,7 @@ The jumpers JP1 (left wing) and JP2 (right wing) set the ADDR pin. Pad 1 is GND,
 | J17 | Hub | 6 holes, 2.54 mm pitch | Touchpad |
 | J9 | Hub | 6 holes, 2.54 mm pitch | AUX header |
 | J4 | Hub, left edge | Header, 2 pins, 1.25 mm pitch, side entry | Battery |
-| J18 | Hub, near the USB port | 2 holes, 2.54 mm pitch | 5 V charge input |
+| J18 | Hub, near the USB port | 3 holes, 2.54 mm pitch | 5 V charge input with a detect contact |
 
 The FFC connectors are Hanxia HX0.5 parts: LCSC C5691130 with 5 pins and LCSC C5691131 with 6 pins. The footprint of J4 has the geometry of the Molex PicoBlade 53048-0210.
 
@@ -97,7 +98,7 @@ The FFC connectors are Hanxia HX0.5 parts: LCSC C5691130 with 5 pins and LCSC C5
 | Touchpad (J3, J17) | RDY | NRST | GND | 3V3 | SCL | SDA |
 | AUX (J9) | AUX1 | AUX2 | AUX3 | AUX4 | GND | 3V3 |
 | Battery (J4) | GND | VBAT | | | | |
-| Charge (J18) | +5 V | GND | | | | |
+| Charge (J18) | +5 V | GND | DET | | | |
 
 The INT pin is INT_L on the connectors of the left side and INT_R on the connectors of the right side.
 
@@ -143,6 +144,8 @@ The sensor for the Legion Go build is the [Waveshare UART Fingerprint Sensor (D)
 ## Power
 
 The battery connects to J4. The charger on the XIAO charges the battery when 5 V is present on the USB port or on J18. The holes of J18 are for an external 5 V supply, for example magnetic pogo pins. D1 stops current from the USB port to J18.
+
+Hole 3 of J18 is the detect contact. R7 connects it to GND through 5.1 kΩ. A charger can use this resistor to find the keyboard and to turn on 5 V only when the keyboard is connected. The detect contact does not connect to the XIAO. A supply that is always on needs only holes 1 and 2.
 
 The board has no hardware power switch. A switch in the battery line also stops the charge. The button SW46 puts the keyboard into soft off and wakes it. Soft off is a ZMK state in which the controller is in System OFF.
 
