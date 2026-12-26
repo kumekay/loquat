@@ -1,3 +1,11 @@
 .claude/
 .agents/
 ergogen/output/
+loquat-pcb/analysis/
+loquat-pcb/datasheets/
+loquat-pcb/.history/
+*.kicad_prl
+*.lck
+_notes/
+logo/scripts/build/
+__pycache__/
