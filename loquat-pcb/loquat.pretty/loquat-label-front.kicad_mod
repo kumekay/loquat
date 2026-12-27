@@ -1,0 +1,78 @@
+(footprint "loquat-label-front"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Name and link for the front silkscreen. Place it at X 77.11 mm, Y 112.08 mm, angle -42.")
+	(property "Reference" "LABEL"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5875d5ba-8a9f-4d37-8761-9d686b678ea2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "loquat-label-front"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af2a7e70-0476-48bc-bcd7-33e5c758e2e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f196cd29-4411-4d32-9512-2527bc02e5af")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1d3685a-416f-44c6-a05a-b43f21b08843")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "LOQUAT"
+		(at 0 -1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ea2ba034-3194-4eb4-ad43-eb8b28ce297f")
+		(effects
+			(font
+				(size 3.2 3.2)
+				(thickness 0.45)
+			)
+		)
+	)
+	(fp_text user "kumekay.com/loquat"
+		(at 0 2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ff0b443f-8443-4b26-8247-a89cf6e8185e")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

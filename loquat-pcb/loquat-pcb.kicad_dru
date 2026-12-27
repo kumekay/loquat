@@ -1,0 +1,15 @@
+(version 1)
+
+# The 0.5 mm pitch FFC connectors have 0.35 mm pads, so the gap between
+# their pads is 0.15 mm. JLCPCB makes 0.1 mm gaps on 2-layer boards.
+(rule "FFC 0.5 mm pitch pads"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('loquat:hanxia-HX0.5-*') && B.memberOfFootprint('loquat:hanxia-HX0.5-*')")
+	(constraint clearance (min 0.15mm)))
+
+
+# Some plated GND pads next to tracks have room for only one spoke on the
+# front. The GND zone on the back also connects these pads.
+(rule "Front GND zones, plated pads"
+	(layer F.Cu)
+	(condition "A.Name == 'GND front*' && (B.Pad_Type == 'Through-hole' || B.memberOfFootprint('loquat:PG1316S'))")
+	(constraint min_resolved_spokes 1))
